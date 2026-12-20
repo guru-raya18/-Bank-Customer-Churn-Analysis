@@ -39,3 +39,8 @@ The goal is to provide actionable insights that can help the bank improve custom
 
 ## Conclusion
 This project demonstrates how SQL, Python and Power BI can be used together to analyze customer churn and generate actionable business insights.
+
+## Power BI Dashboard
+
+![Bank Customer Churn Dashboard](powerbi/dashboard_screenshot.png)
+
