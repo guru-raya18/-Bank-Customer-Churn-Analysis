@@ -40,6 +40,12 @@ The goal is to provide actionable insights that can help the bank improve custom
 ## Conclusion
 This project demonstrates how SQL, Python and Power BI can be used together to analyze customer churn and generate actionable business insights.
 
+## Python Analysis
+
+The following Google Colab notebook contains the Python data cleaning and exploratory data analysis.
+
+[View Python Analysis Notebook](Bank_Customer_Churn_Analysis.ipynb)
+
 ## Power BI Dashboard
 
 ![Bank Customer Churn Dashboard](Screenshot%202026-12-20%20193636.png)
