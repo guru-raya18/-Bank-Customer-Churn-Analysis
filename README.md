@@ -42,5 +42,5 @@ This project demonstrates how SQL, Python and Power BI can be used together to a
 
 ## Power BI Dashboard
 
-![Bank Customer Churn Dashboard](powerbi/dashboard_screenshot.png)
+![Bank Customer Churn Dashboard](Screenshot%202026-12-20%20193636.png)
 
